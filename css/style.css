@@ -1,0 +1,277 @@
+* {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+    /* border: 1px solid red; */
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.header-wrap {
+    width: 100%;
+    height: auto;
+    background-color: #ffa500;
+    color: #ffffff;
+}
+
+header {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+header .logo {
+    width: 30%;
+    padding: 20px 10px;
+    font-size: 53px;
+}
+
+header nav {
+    width: 40%;
+    padding: 20px 10px;
+}
+
+header nav li {
+    list-style: none;
+    display: inline-block;
+}
+
+header nav li a {
+    color: #ffffff;
+    padding: 10px;
+    display: block;
+    text-decoration: none;
+}
+
+header nav li a:hover {
+    background-color: #c18009;
+    border-radius: 10px;
+}
+
+header .search-area {
+    width: 20%;
+    padding: 20px 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+header .search-area .search-box {
+    width: 60%;
+    height: 50px;
+    border-radius: 25px 0 0 25px;
+    font-size: 18px;
+}
+
+header .search-area .search-btn {
+    width: 35%;
+    height: 50px;
+    border-radius: 0px 25px 25px 0;
+    font-size: 18px;
+    text-align: center;
+}
+
+.hero-wrap {
+    width: 100%;
+    height: auto;
+    background-color: #f1f1f1;
+}
+
+.hero {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.hero aside {
+    width: 30%;
+    height: auto;
+    background-color: #ffffff;
+    border-radius: 20px;
+}
+
+.hero .slide {
+    width: 65%;
+    height: 100vh;
+    padding: 70px 20px 10px;
+    background-image: url('img/bg.jpg');
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.hero .slide h1 {
+    color: #ffffff;
+    font-size: 4rem;
+}
+
+.hero .slide h2 {
+    color: #ffa500;
+    font-size: 3rem;
+}
+
+.hero .slide p {
+    color: #ffffff;
+    font-size: 1.5rem;
+}
+
+.hero .slide .btn {
+    width: 150px;
+}
+
+.hero aside li {
+    display: block;
+    list-style: none;
+    padding-top: 10px;
+}
+
+.hero aside li a {
+    color: #000000;
+    border-radius: 10px;
+    border-bottom: 1px solid #000000;
+    display: block;
+    padding: 10px;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.hero aside li a:hover {
+    background-color: #ffa500;
+    color: #ffffff;
+    border-radius: 10px;
+}
+
+
+.btn {
+    /* width: 200px; */
+    height: auto;
+    display: block;
+    background-color: #ffa500;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 25px;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #000000;
+    color: #ffa500;
+}
+
+.shop-wrap {
+    width: 100%;
+    height: auto;
+    background-color: #e1e1e1;
+}
+
+.shop-wrap h2 {
+    font-size: 38px;
+    padding: 32px 0;
+    text-align: center;
+    border-bottom: 5px solid #ffa500;
+    color: #c18009;
+}
+
+.shop {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 72px 0;
+}
+
+.shop .box {
+    width: 30%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #ffffff;
+}
+
+.shop .box .box-left {
+    width: 50%;
+}
+
+.shop .box .box-left img {
+    width: 100%;
+}
+
+.shop .box .box-right {
+    width: 45%;
+    padding: 20px;
+}
+
+.shop .box .box-right h3 {
+    display: block;
+    font-size: 25px;
+    color: #000000;
+}
+
+.shop .box .box-right h5 {
+    display: block;
+    font-size: 25px;
+    color: #ffa500;
+}
+
+.shop .card {
+    width: 23%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #ffffff;
+    border-radius: 15px;
+}
+
+.shop .card .card-img {
+    width: 100%;
+}
+
+.shop .card .card-img img {
+    width: 100%;
+}
+
+.shop .card .card-details {
+    width: 100%;
+    padding: 20px;
+}
+
+.shop .card .card-details h3 {
+    display: block;
+    font-size: 25px;
+    color: #000000;
+}
+
+.shop .card .card-details h5 {
+    display: block;
+    font-size: 25px;
+    color: #ffa500;
+}
+
+.shop .card .card-details .btn {
+    width: 80%;
+}
+
+.footer-wrap {
+    width: 100%;
+    height: auto;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+footer {
+    width: 80%;
+    height: 65px;
+    margin: 0 auto;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 18px;
+}
